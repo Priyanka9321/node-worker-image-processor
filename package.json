@@ -1,0 +1,15 @@
+{
+  "name": "parallel-image-processor",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Priyanka Yadav",
+  "type": "module",
+  "main": "normal.js",
+  "scripts": {
+    
+  },
+  "dependencies": {
+    "jimp": "^1.6.0"
+  }
+}

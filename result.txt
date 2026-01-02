@@ -1,0 +1,9 @@
+Normal Processing vs Multithreading Processing
+
+▶ Normal Processing
+Total Time (Without Multithreading): 227.26 seconds
+
+▶ Multithreading Processing
+Total Time (With Multithreading): 168.03 seconds
+
+Note:Multithreading significantly improves performance by processing images in parallel.
